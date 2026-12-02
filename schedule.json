@@ -1,0 +1,782 @@
+{
+ "title": "Finals Sprint",
+ "timezone": "America/Chicago",
+ "courses": {
+  "fin374c": {
+   "name": "FIN 374C",
+   "full": "Valuation · Butler · Ch 8–12"
+  },
+  "fin367": {
+   "name": "FIN 367",
+   "full": "Investments · cumulative final"
+  },
+  "re358": {
+   "name": "RE 358",
+   "full": "Real Estate · Quizzes 4A, 5A, 6A"
+  },
+  "sweep": {
+   "name": "Sweep",
+   "full": "Parking-lot sweep"
+  }
+ },
+ "exams": [
+  {
+   "course": "fin374c",
+   "date": "2026-12-07",
+   "label": "FIN 374C Exam II",
+   "when": "Mon 12/7 · 3:30–4:45 PM · GSB 2.122"
+  },
+  {
+   "course": "re358",
+   "date": "2026-12-10",
+   "label": "RE 358 Exam",
+   "when": "Thu 12/10 · time: check Canvas"
+  },
+  {
+   "course": "fin367",
+   "date": "2026-12-11",
+   "label": "FIN 367 Final",
+   "when": "Fri 12/11 · time set by Registrar",
+   "must": true
+  }
+ ],
+ "rules": [
+  "25-minute rule: if you've been stuck on one concept for 25 minutes, hit Park, write the question down, and move on. Moving on half-knowing it beats spending another hour on it.",
+  "Exam pacing: about 4 min per question. Checkpoints: Q10 by 40 min, Q20 by 80 min, Q30 by 110 min. If a question takes more than 3 min, flag it, pick your best guess, and come back if there's time. Never leave one blank.",
+  "Every block has an end time. When it hits, stop, even mid-chapter. Whatever's left goes to the parking lot.",
+  "Parked items get 10 minutes max in a sweep. If it's still unclear, leave it parked; review day picks it up.",
+  "FIN 367: work from the actual exams. For each miss, read the solution, cover it, redo it, and write one sentence on why the right answer is right.",
+  "Explain it like you're 8. If you can't say it simply, that's the part to rewrite."
+ ],
+ "days": [
+  {
+   "date": "2026-12-01",
+   "note": "Short night on purpose: close out Ch 8 and get set up.",
+   "blocks": [
+    {
+     "id": "d01-374-ch8",
+     "time": "9:30–10:30 PM",
+     "course": "fin374c",
+     "hours": 1,
+     "title": "Finish Ch 8",
+     "detail": "Last section + any end-of-chapter problems you haven't done. Then write 5 true/false statements about Ch 8 in plain words. Exam I points went on T/F and concepts, so start that habit now."
+    },
+    {
+     "id": "d01-367-e1quick",
+     "time": "10:45 PM–12:15 AM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Exam 1 quick wins: Q3, Q4, Q5 + Harvard case",
+     "detail": "Q3 breakeven inflation ≈ nominal yield − TIPS yield (5.24 − 2.18 = 3.06%). Q4 HPR = (P1 − P0 + Div)/P0 = 7.5%. Q5 money market: short-term & liquid but NOT risk-free (a, c, d). Harvard: policy portfolio = asset allocation (Q19); hybrid model = internal + external managers (Q21). Make flashcards for the case."
+    },
+    {
+     "id": "d01-re-4a",
+     "time": "12:30–1:30 AM",
+     "course": "re358",
+     "hours": 1,
+     "title": "Quiz 4A: first read",
+     "detail": "Read every question once. Make flashcards for the conceptual ones (he'll ask them almost word for word). Star the math questions."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "blocks": [
+    {
+     "id": "d02-re-4a",
+     "time": "12:30–2:30 PM",
+     "course": "re358",
+     "hours": 2,
+     "title": "Quiz 4A: lock it in",
+     "detail": "Finish the 4A flashcards. Then redo every math question on a blank page without looking, and check against the key."
+    },
+    {
+     "id": "d02-367-ch6",
+     "time": "3:00–4:30 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Ch 6: risk aversion & dominance (Exam 1 Q8, Q10)",
+     "detail": "Q8: accepting a gamble with positive expected value (+$500) doesn't tell you the attitude. Risk-neutral, risk-loving or mildly risk-averse investors could all take it. Q10: X dominates Y only if higher mean AND lower/equal SD; Sharpe = (E[r] − rf)/σ. Re-check Q11, Q15 while you're there."
+    },
+    {
+     "id": "d02-367-ch7",
+     "time": "6:00–8:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Ch 7: separation & the tangency portfolio (Exam 1 Q17, Q23)",
+     "detail": "Big idea in kid words: everyone holds the SAME risky portfolio (the tangency one). Risk aversion only changes how much you put in it vs T-bills. So Q17: keep the S&P fund, hold less of it, more T-bills (D). Q23: the tangency portfolio's mix changes only if inputs change, like the risk-free rate (A). Then redo Q12–14 fast to keep the math warm."
+    },
+    {
+     "id": "d02-374-ch9",
+     "time": "9:00 PM–1:00 AM",
+     "course": "fin374c",
+     "hours": 4,
+     "title": "Ch 9",
+     "detail": "Read it, then rewrite your notes like you're explaining it to an 8-year-old. Do the end-of-chapter problems. Finish with 5 T/F statements."
+    },
+    {
+     "id": "d02-sweep",
+     "time": "1:00–1:30 AM",
+     "course": "sweep",
+     "hours": 0.5,
+     "title": "Parking-lot sweep",
+     "detail": "Anything you parked today gets 10 minutes max. Still fuzzy? Leave it parked. Sunday's review handles it."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "blocks": [
+    {
+     "id": "d03-re-5a",
+     "time": "12:30–2:30 PM",
+     "course": "re358",
+     "hours": 2,
+     "title": "Quiz 5A: flashcards + math",
+     "detail": "Same drill as 4A: flashcards for the conceptual questions, then redo the math from a blank page."
+    },
+    {
+     "id": "d03-367-ch9",
+     "time": "3:00–6:00 PM",
+     "course": "fin367",
+     "hours": 3,
+     "title": "Ch 9: CAPM (Exam 1 Q26, Q28–Q30 + Exam 2 Q1)",
+     "detail": "4 of 5 CAPM questions were wrong, so this block matters. Central claim: the market portfolio is mean-variance efficient (Q29). If CAPM holds, just holding the index is optimal (Q28). Investors do NOT need the same risk aversion (Q26). Alpha = actual E[r] − [rf + β(E[rM] − rf)] (Q30, Exam 2 Q1: a significant alpha violates CAPM). Write the 'CAPM in 5 sentences' card."
+    },
+    {
+     "id": "d03-374-ch10",
+     "time": "7:30–11:30 PM",
+     "course": "fin374c",
+     "hours": 4,
+     "title": "Ch 10",
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements."
+    },
+    {
+     "id": "d03-sweep",
+     "time": "11:30 PM–12:00 AM",
+     "course": "sweep",
+     "hours": 0.5,
+     "title": "Parking-lot sweep",
+     "detail": "10 minutes per parked item, max."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "blocks": [
+    {
+     "id": "d04-re-6a",
+     "time": "12:30–2:30 PM",
+     "course": "re358",
+     "hours": 2,
+     "title": "Quiz 6A: flashcards + math",
+     "detail": "Flashcards for the conceptual questions, then redo the math from a blank page. That's your first pass on all three quizzes done."
+    },
+    {
+     "id": "d04-367-e1second",
+     "time": "3:00–6:30 PM",
+     "course": "fin367",
+     "hours": 3.5,
+     "title": "Exam 1 second pass: all 13 misses cold + Ch 8",
+     "detail": "Two days after the first pass, redo every Exam 1 miss (Q3, 4, 5, 8, 10, 17, 19, 21, 23, 26, 28, 29, 30) with the solutions covered. Then Ch 8 index model: alpha, beta, systematic vs firm-specific variance, R². It feeds straight into CAPM and Exam 2 Q1."
+    },
+    {
+     "id": "d04-374-ch11",
+     "time": "8:00 PM–12:00 AM",
+     "course": "fin374c",
+     "hours": 4,
+     "title": "Ch 11",
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements."
+    },
+    {
+     "id": "d04-sweep",
+     "time": "12:00–12:30 AM",
+     "course": "sweep",
+     "hours": 0.5,
+     "title": "Parking-lot sweep",
+     "detail": "10 minutes per parked item, max."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "note": "No RE today on purpose. A day off before round 2 makes the memorization stick better.",
+   "blocks": [
+    {
+     "id": "d05-367-bondscheck",
+     "time": "1:00–3:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Bonds under the clock: Exam 2 Q20–Q30",
+     "detail": "You never got to these, so check them now: 11 questions in 44 minutes (4 min each), closed book. Then learn only the ones you actually couldn't do. Key formulas: price = Σ CF/(1+r_t)^t; forward f = (1+r2)²/(1+r1) − 1; modified duration = D/(1+y); default probability: price×(1+rf) = (1−p)·face + p·recovery."
+    },
+    {
+     "id": "d05-374-ch12",
+     "time": "5:00–9:00 PM",
+     "course": "fin374c",
+     "hours": 4,
+     "title": "Ch 12",
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements. That's all five chapters done."
+    },
+    {
+     "id": "d05-374-mix",
+     "time": "10:00 PM–12:00 AM",
+     "course": "fin374c",
+     "hours": 2,
+     "title": "Ch 8–10 closed-book problem redo",
+     "detail": "Pick 3 problems per chapter that you got wrong or found hard. Do them closed book, then check. Anything you can't do gets parked."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Night before FIN 374C. Hard stop and in bed by ~2 AM. Sleep is worth more than one more problem.",
+   "blocks": [
+    {
+     "id": "d06-367-e1hw",
+     "time": "12:30–3:00 PM",
+     "course": "fin367",
+     "hours": 2.5,
+     "title": "Exam 1 math reps: HW 1–3, timed",
+     "detail": "Redo the HW 1–3 problems you got wrong, or ones you'd hesitate on, at exam pace (about 4 min each): HPR & real returns, utility & y*, two-asset portfolio variance, min-variance weights, SML alpha. The goal is speed, not new learning."
+    },
+    {
+     "id": "d06-374-mix",
+     "time": "4:00–7:00 PM",
+     "course": "fin374c",
+     "hours": 3,
+     "title": "Ch 11–12 problems + all HW closed-book",
+     "detail": "Butler gives no practice exams, so the HW and end-of-chapter problems are your practice exam. Time yourself."
+    },
+    {
+     "id": "d06-374-tf",
+     "time": "8:00–10:30 PM",
+     "course": "fin374c",
+     "hours": 2.5,
+     "title": "Concepts & T/F drill",
+     "detail": "Go through your 25 T/F statements (5 per chapter) plus each chapter summary. Say each big idea out loud in one sentence. This is where you lost points on Exam I."
+    },
+    {
+     "id": "d06-374-sheet",
+     "time": "10:30–11:30 PM",
+     "course": "fin374c",
+     "hours": 1,
+     "title": "One-pager + 374C parking-lot sweep",
+     "detail": "One page with every formula plus the 10 ideas most likely to show up as T/F. Clear the 374C parking lot. Then stop."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "note": "EXAM DAY: FIN 374C 3:30–4:45 PM, GSB 2.122 (paper + calculator). FIN 367 review class right after at 5 PM.",
+   "blocks": [
+    {
+     "id": "d07-374-final",
+     "time": "12:30–2:00 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Light review: one-pager + T/F only",
+     "detail": "No new material. Eat. Calculator + pencils."
+    },
+    {
+     "id": "d07-exam",
+     "kind": "exam",
+     "time": "3:30–4:45 PM",
+     "course": "fin374c",
+     "title": "FIN 374C Exam II · GSB 2.122",
+     "detail": "Ch 8–12. Paper + calculator."
+    },
+    {
+     "id": "d07-class",
+     "kind": "class",
+     "time": "5:00 PM",
+     "course": "fin367",
+     "title": "FIN 367 review class",
+     "detail": "Go. Bring your CAPM and tangency questions."
+    },
+    {
+     "id": "d07-367-ex1",
+     "time": "8:00–11:00 PM",
+     "course": "fin367",
+     "hours": 3,
+     "title": "Exam 1 full retake: timed, with checkpoints",
+     "detail": "Version A (same questions, new order), 120 minutes, only the note sheet the exam allows. Use the checkpoints: Q10 by 40 min, Q20 by 80 min. Flag anything over 3 min. Target: 25/30 (you had 17). Then redo every miss cold."
+    },
+    {
+     "id": "d07-sweep",
+     "time": "11:00–11:30 PM",
+     "course": "sweep",
+     "hours": 0.5,
+     "title": "FIN 367 parking-lot sweep",
+     "detail": "10 minutes per parked item, max."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "blocks": [
+    {
+     "id": "d08-re-r2a",
+     "time": "12:30–2:30 PM",
+     "course": "re358",
+     "hours": 2,
+     "title": "RE round 2: Quiz 4A + 5A",
+     "detail": "Shuffle the flashcards together. Do the math questions from a blank page. You need to know how to do them, not memorize the answers."
+    },
+    {
+     "id": "d08-367-e2rest",
+     "time": "3:00–6:30 PM",
+     "course": "fin367",
+     "hours": 3.5,
+     "title": "Exam 2 non-bond misses: arbitrage, EMH, behavioral, DFA",
+     "detail": "Q18 state prices: solve 2q_E + q_S = 1.70 and q_E + 2q_S = 1.15 → q_E = 0.75. Q4 event math: value per share if won = $60M/12M = $5, then each price jump = Δprobability × $5. Q14: efficiency doesn't need error-free investors; idiosyncratic errors cancel (b, c). DFA (Q11): factors have positive expected returns, that's the whole view (a). Quick pass over Fama-French, which you got right."
+    },
+    {
+     "id": "d08-367-options",
+     "time": "8:00–11:30 PM",
+     "course": "fin367",
+     "hours": 3.5,
+     "title": "Option valuation (Exam 3 Q15–Q17, Q19)",
+     "detail": "Put-call parity: C = P + S − X/(1+r)^T (Q17 → $5.69). Intrinsic value = what it pays if exercised now; time value = price − intrinsic, largest near the strike and not zero out of the money (Q15, Q19). Binomial: hedge ratio = shares per option, = (Cu − Cd)/(Su − Sd); the replicating portfolio buys H shares and borrows (Q16, Q18). Black-Scholes hedge ratio = N(d1)."
+    },
+    {
+     "id": "d08-sweep",
+     "time": "11:30 PM–12:00 AM",
+     "course": "sweep",
+     "hours": 0.5,
+     "title": "Parking-lot sweep",
+     "detail": "10 minutes per parked item, max."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "note": "If the RE exam turns out to be in the morning, skip the late stuff and be in bed by 1 AM.",
+   "blocks": [
+    {
+     "id": "d09-re-r2b",
+     "time": "12:30–3:00 PM",
+     "course": "re358",
+     "hours": 2.5,
+     "title": "RE round 2: Quiz 6A + full mixed drill",
+     "detail": "6A flashcards, then all three quizzes shuffled. Anything you miss twice goes on a last-look list for tomorrow."
+    },
+    {
+     "id": "d09-367-ex2",
+     "time": "3:30–7:30 PM",
+     "course": "fin367",
+     "hours": 4,
+     "title": "Exam 2 full retake: pacing test",
+     "detail": "Version A or B for new numbers, 120 minutes. This is the real test of the pacing fix: you need to reach Q30 with time left. Use the checkpoints (Q10 by 40, Q20 by 80, Q30 by 110), and flag-and-guess anything over 3 min. Then redo every miss."
+    },
+    {
+     "id": "d09-367-futures",
+     "time": "8:30–10:00 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Futures & forwards (Exam 3 Q26, Q27)",
+     "detail": "Forward with dividend yield, annual carry: F = S(1 + r − d)^T (Q26 → $96.45). With storage/convenience: net cost of carry (Q25). Hedging: hedge by taking the side opposite your exposure (long stocks → sell index futures; farmer → sell wheat). Futures with no exposure add risk. Hedges work without holding to maturity (Q27 = a, b, c)."
+    },
+    {
+     "id": "d09-re-last",
+     "time": "10:00–10:30 PM",
+     "course": "re358",
+     "hours": 0.5,
+     "title": "RE last-look list",
+     "detail": "Only the cards you missed twice."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "note": "EXAM DAY: RE 358. Check the exact time and room on Canvas.",
+   "blocks": [
+    {
+     "id": "d10-re-pre",
+     "time": "Before the exam",
+     "course": "re358",
+     "hours": 0.5,
+     "title": "30-min rapid flashcard pass",
+     "detail": "Last-look list + a quick run through every math question type."
+    },
+    {
+     "id": "d10-exam",
+     "kind": "exam",
+     "time": "Time: check Canvas",
+     "course": "re358",
+     "title": "RE 358 Exam",
+     "detail": "Quizzes 4A, 5A, 6A."
+    },
+    {
+     "id": "d10-367-ex3",
+     "time": "After the exam",
+     "course": "fin367",
+     "hours": 3,
+     "title": "Exam 3 full retake: timed, then fix misses",
+     "detail": "Version A or C for new numbers, 120 minutes. You were closest to the mean here, so this is mostly confirming the option-valuation fixes stuck."
+    },
+    {
+     "id": "d10-367-ch34",
+     "time": "Next block",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Funds, short sales, crypto (Exam 3 Q2, Q3, Q6, Q30)",
+     "detail": "Short sale return on margin = (sale − buyback − dividends)×shares ÷ margin posted (Q6 → 36.73%). ETF premium: AP buys the basket, creates shares, sells them, so shares outstanding rise (Q3). Share classes: front load hurts less the longer you hold (Q2). Griffin: most crypto isn't functional as currency; illicit activity is widespread (Q30)."
+    },
+    {
+     "id": "d10-367-sheet",
+     "time": "Evening",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Build the note sheet",
+     "detail": "If the final allows note pages like the midterms did, fill them with one worked example of every math type you missed: bond price from spots, forward rate, realized return, duration, default probability, state price, put-call parity, forward with dividend yield, short-sale return."
+    },
+    {
+     "id": "d10-367-sweep",
+     "time": "Late",
+     "course": "fin367",
+     "hours": 1,
+     "title": "Final FIN 367 parking-lot sweep",
+     "detail": "Last pass on everything still parked, starting with CAPM and Exam 1 material. Then sleep. Being rested will help more than another hour tonight."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "note": "FINAL: FIN 367 (time set by Registrar). Just the one-page sheet + Exam 1 hit list today. You've put in the work.",
+   "blocks": [
+    {
+     "id": "d11-367-pre",
+     "time": "Before the exam",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Note sheet + the 'missed twice' list only",
+     "detail": "No new material. Write the pacing checkpoints at the top of your note sheet. Eat something real."
+    },
+    {
+     "id": "d11-exam",
+     "kind": "exam",
+     "time": "Time: Registrar",
+     "course": "fin367",
+     "title": "FIN 367 Final (cumulative)",
+     "detail": "Need about 21 of 30 right. Pace with the checkpoints, flag and guess at 3 min, and answer everything."
+    }
+   ]
+  }
+ ],
+ "diagnostic": {
+  "course": "fin367",
+  "target": "A 70% on a 30-question, 120-point final means about 84/120, or 21 correct. The three midterms averaged 17.7 correct, so the job is about 4 more right answers.",
+  "policy": "Your lowest midterm (Exam 1) gets replaced by the final if that helps, so the final effectively counts twice.",
+  "exams": [
+   {
+    "label": "Exam 1",
+    "version": "C",
+    "score": 68,
+    "mean": 93.4,
+    "sd": 16.0,
+    "topics": [
+     {
+      "name": "CAPM concepts & SML alpha (Ch 9)",
+      "asked": [
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "missed": [
+       26,
+       28,
+       29,
+       30
+      ]
+     },
+     {
+      "name": "Separation & tangency portfolio (Ch 7)",
+      "asked": [
+       17,
+       23
+      ],
+      "missed": [
+       17,
+       23
+      ]
+     },
+     {
+      "name": "Harvard Management Co. case",
+      "asked": [
+       19,
+       20,
+       21
+      ],
+      "missed": [
+       19,
+       21
+      ]
+     },
+     {
+      "name": "Returns, inflation & TIPS (Ch 5)",
+      "asked": [
+       3,
+       4,
+       6,
+       7,
+       9
+      ],
+      "missed": [
+       3,
+       4
+      ]
+     },
+     {
+      "name": "Risk aversion & dominance (Ch 6)",
+      "asked": [
+       8,
+       10,
+       11,
+       14,
+       15,
+       22,
+       24
+      ],
+      "missed": [
+       8,
+       10
+      ]
+     },
+     {
+      "name": "Money market & asset classes (Ch 2)",
+      "asked": [
+       1,
+       2,
+       5
+      ],
+      "missed": [
+       5
+      ]
+     },
+     {
+      "name": "Portfolio math & diversification (Ch 7)",
+      "asked": [
+       12,
+       13,
+       16,
+       18,
+       25
+      ],
+      "missed": []
+     }
+    ]
+   },
+   {
+    "label": "Exam 2",
+    "version": "C",
+    "score": 64,
+    "mean": 78.5,
+    "sd": 19.9,
+    "topics": [
+     {
+      "name": "Bonds (Ch 14–16): ran out of time",
+      "asked": [
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "missed": [
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "timeout": [
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ]
+     },
+     {
+      "name": "DFA case",
+      "asked": [
+       11
+      ],
+      "missed": [
+       11
+      ]
+     },
+     {
+      "name": "Behavioral finance (Ch 12)",
+      "asked": [
+       14,
+       15
+      ],
+      "missed": [
+       14
+      ]
+     },
+     {
+      "name": "CAPM alpha & regressions",
+      "asked": [
+       1,
+       5
+      ],
+      "missed": [
+       1
+      ]
+     },
+     {
+      "name": "Efficient markets (Ch 11)",
+      "asked": [
+       2,
+       3,
+       4
+      ],
+      "missed": [
+       4
+      ]
+     },
+     {
+      "name": "Arbitrage & state prices",
+      "asked": [
+       16,
+       17,
+       18,
+       19
+      ],
+      "missed": [
+       18
+      ]
+     },
+     {
+      "name": "Fama-French & multifactor (Ch 10, 13)",
+      "asked": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       12,
+       13
+      ],
+      "missed": []
+     }
+    ],
+    "note": "Highest curve of the three; the professor said it was too hard."
+   },
+   {
+    "label": "Exam 3",
+    "version": "B",
+    "score": 80,
+    "mean": 90.8,
+    "sd": 18.8,
+    "topics": [
+     {
+      "name": "Option valuation (Ch 21)",
+      "asked": [
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "missed": [
+       15,
+       16,
+       17,
+       19
+      ]
+     },
+     {
+      "name": "Funds, ETFs, hedge funds (Ch 4)",
+      "asked": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "missed": [
+       2,
+       3
+      ]
+     },
+     {
+      "name": "Futures & forwards (Ch 22)",
+      "asked": [
+       25,
+       26,
+       27,
+       28
+      ],
+      "missed": [
+       26,
+       27
+      ]
+     },
+     {
+      "name": "Crypto (Griffin)",
+      "asked": [
+       29,
+       30
+      ],
+      "missed": [
+       30
+      ]
+     },
+     {
+      "name": "Trading, margin & orders (Ch 3)",
+      "asked": [
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "missed": [
+       6
+      ]
+     },
+     {
+      "name": "Option payoffs & strategies (Ch 20)",
+      "asked": [
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      "missed": []
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Exam 2 Q22–Q30 weren't reached because time ran out, so that's a pacing problem, not a bond problem. It's the same habit as overthinking while studying: too long on one question. Every timed retake now has checkpoints.",
+   "Exam 1 is the real weak spot: 25 points under the mean (−1.6 SD), and the final replaces it. It gets the most hours, mostly on CAPM and the separation/tangency concepts. Your portfolio math was already right.",
+   "Cases (Harvard, DFA, Griffin) cost 4 questions = 16 points. That's an hour of memorizing for easy points."
+  ]
+ }
+}
