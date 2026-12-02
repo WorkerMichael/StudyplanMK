@@ -59,7 +59,7 @@
      "course": "fin374c",
      "hours": 1,
      "title": "Finish Ch 8",
-     "detail": "Last section + any end-of-chapter problems you haven't done. Then write 5 true/false statements about Ch 8 in plain words. Exam I points went on T/F and concepts, so start that habit now."
+     "detail": "Last section + any end-of-chapter problems you haven't done. Then write 5 multiple-choice questions on Ch 8 with believable wrong answers, and one line on why each wrong answer is wrong. Exam I points went on multiple choice, so start that habit now."
     },
     {
      "id": "d01-367-e1quick",
@@ -112,7 +112,7 @@
      "course": "fin374c",
      "hours": 4,
      "title": "Ch 9",
-     "detail": "Read it, then rewrite your notes like you're explaining it to an 8-year-old. Do the end-of-chapter problems. Finish with 5 T/F statements."
+     "detail": "Read it, then rewrite your notes like you're explaining it to an 8-year-old. Do the end-of-chapter problems. Finish with 5 multiple-choice questions + why each wrong answer is wrong."
     },
     {
      "id": "d02-sweep",
@@ -149,7 +149,7 @@
      "course": "fin374c",
      "hours": 4,
      "title": "Ch 10",
-     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements."
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 multiple-choice questions with why each wrong answer is wrong."
     },
     {
      "id": "d03-sweep",
@@ -186,7 +186,7 @@
      "course": "fin374c",
      "hours": 4,
      "title": "Ch 11",
-     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements."
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 multiple-choice questions with why each wrong answer is wrong."
     },
     {
      "id": "d04-sweep",
@@ -216,7 +216,7 @@
      "course": "fin374c",
      "hours": 4,
      "title": "Ch 12",
-     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 T/F statements. That's all five chapters done."
+     "detail": "Read → rewrite notes in plain words → end-of-chapter problems → 5 multiple-choice questions with why each wrong answer is wrong. That's all five chapters done."
     },
     {
      "id": "d05-374-mix",
@@ -253,8 +253,8 @@
      "time": "8:00–10:30 PM",
      "course": "fin374c",
      "hours": 2.5,
-     "title": "Concepts & T/F drill",
-     "detail": "Go through your 25 T/F statements (5 per chapter) plus each chapter summary. Say each big idea out loud in one sentence. This is where you lost points on Exam I."
+     "title": "Multiple-choice drill",
+     "detail": "Swap in your 25 questions (5 per chapter) in random order and answer them cold. For every miss, figure out which wrong answer fooled you and why. That's where Exam I points went. Then re-read each chapter summary and say each big idea out loud in one sentence."
     },
     {
      "id": "d06-374-sheet",
@@ -262,7 +262,7 @@
      "course": "fin374c",
      "hours": 1,
      "title": "One-pager + 374C parking-lot sweep",
-     "detail": "One page with every formula plus the 10 ideas most likely to show up as T/F. Clear the 374C parking lot. Then stop."
+     "detail": "One page: every formula, plus the ideas that look alike and are easy to mix up in multiple choice (the usual trap answers). Clear the 374C parking lot. Then stop."
     }
    ]
   },
@@ -275,8 +275,8 @@
      "time": "12:30–2:00 PM",
      "course": "fin374c",
      "hours": 1.5,
-     "title": "Light review: one-pager + T/F only",
-     "detail": "No new material. Eat. Calculator + pencils."
+     "title": "Light review: one-pager + MC traps only",
+     "detail": "No new material. Eat. Calculator + pencils. On the exam: cross out wrong answers first, watch for NOT/EXCEPT, and if two answers look right, pick the one that answers exactly what's asked."
     },
     {
      "id": "d07-exam",
